@@ -1,0 +1,7 @@
+interface:
+  display_name: "Product Research & Buying Advisor"
+  short_description: "Gated, evidence-driven product research and buying advice"
+  default_prompt: "Use $evans-product-research-skill to research and recommend the best product for my needs."
+
+policy:
+  allow_implicit_invocation: true
